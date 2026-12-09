@@ -1,7 +1,4 @@
-[igs_troubleshooting_assistant_mt_hafnia_excel.html](https://github.com/user-attachments/files/36084578/igs_troubleshooting_assistant_mt_hafnia_excel.html)
-# InertGas-Assistance
-Untuk membantu perwira jaga dalam menggunakana dan maintance inertgas
-<!DOCTYPE html>
+
 <html lang="id" class="dark">
 <head>
   <meta charset="UTF-8" />
